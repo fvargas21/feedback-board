@@ -1,0 +1,55 @@
+{
+  "feedback": [
+    {
+      "id": "f1",
+      "title": "Mejorar el rendimiento de la página de inicio",
+      "description": "Optimizar imágenes y cargar de forma diferida",
+      "category": "enhancement",
+      "status": "f3",
+      "votes": 12,
+      "comments": [
+        {
+          "id": "c1",
+          "author": "Ana",
+          "message": "Totalmente de acuerdo"
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "title": "Añadir modo oscuro",
+      "description": "Implementar tema oscuro para mejorar la experiencia",
+      "category": "feature",
+      "status": "in-progress",
+      "votes": 8,
+      "comments": []
+    },
+    {
+      "id": "f3",
+      "title": "Corregir bug en el formulario",
+      "description": "El botón de envío no funciona en móviles",
+      "category": "bug",
+      "status": "DMu6Zt",
+      "votes": 15,
+      "comments": []
+    },
+    {
+      "id": "DMu6Zt",
+      "votes": 1,
+      "comments": [],
+      "status": "open",
+      "title": "Hola",
+      "description": "scascasc",
+      "category": "feature"
+    },
+    {
+      "id": "H_FfwC",
+      "votes": 0,
+      "comments": [],
+      "status": "in-progress",
+      "title": "Hola",
+      "description": "Prueba 1",
+      "category": "bug"
+    }
+  ]
+}
